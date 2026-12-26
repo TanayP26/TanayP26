@@ -8,7 +8,7 @@ I study computer science at Bennett University, where I specialise in AI. I’m 
 
 ## Featured work
 
-### [Strata](https://github.com/TanayP26/strata) · C++20 limit order book
+### [Strata](https://github.com/TanayP26/strata) · C++ limit order book
 
 What happens when a trader increases the size of an order without changing its price? In Strata, the order loses its place in line. The engine can move it to the back of the queue while keeping its existing memory slot and order ID.
 
@@ -32,6 +32,6 @@ I compared median absolute deviation scoring with Isolation Forest using chronol
 
 ## Tools I use
 
-- **Systems** · C++20, STL, GCC, CMake, Ninja, CTest
+- **Systems** · C++, STL, GCC, CMake, Ninja, CTest
 - **Data and ML** · Python, NumPy, pandas, scikit-learn, Parquet
 - **Applications** · SQL, PostgreSQL, FastAPI, Flask, TypeScript, React, Flutter
