@@ -8,7 +8,7 @@ I study computer science at Bennett University, where I specialise in AI. I’m 
 
 ## Featured work
 
-### Strata · C++20 limit order book · Private
+### [Strata](https://github.com/TanayP26/strata) · C++20 limit order book
 
 What happens when a trader increases the size of an order without changing its price? In Strata, the order loses its place in line. The engine can move it to the back of the queue while keeping its existing memory slot and order ID.
 
